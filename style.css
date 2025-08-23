@@ -459,7 +459,7 @@ html {
 .contact-image {
   flex: 1 1 300px;
   min-height: 400px;
-  background-image: url(Pictures/water-fixture.jpg);
+  background-image: url(Pictures/logonback.PNG);
   background-size: cover;
   background-position: center;
 }
